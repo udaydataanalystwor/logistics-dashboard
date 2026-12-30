@@ -1,0 +1,151 @@
+log_id,vehicle_id,service_date,service_type,cost,vehicle_type
+1,19,2026-01-18,Tyre Replacement,12012,Light Truck
+2,5,2026-01-15,Tyre Replacement,6023,Mini Van
+3,1,2026-02-23,Oil Change,1885,Mini Van
+4,7,2026-07-05,Brake Service,8684,Light Truck
+5,15,2026-03-22,Oil Change,3908,Light Truck
+6,17,2026-06-04,Oil Change,3353,Mini Van
+7,13,2026-08-15,Oil Change,3824,Mini Van
+8,6,2026-09-03,Brake Service,6116,Pickup
+9,3,2026-05-21,Oil Change,3735,Light Truck
+10,11,2026-04-16,Engine Repair,26812,Light Truck
+11,9,2026-07-13,Oil Change,2259,Mini Van
+12,5,2026-05-26,Brake Service,8004,Mini Van
+13,19,2026-07-25,Oil Change,2922,Light Truck
+14,14,2026-10-05,Oil Change,3065,Pickup
+15,13,2026-06-18,Tyre Replacement,11488,Mini Van
+16,12,2026-08-30,Tyre Replacement,14517,Heavy Truck
+17,14,2026-09-10,Tyre Replacement,9723,Pickup
+18,10,2026-06-23,Brake Service,4578,Pickup
+19,11,2026-06-13,Tyre Replacement,15120,Light Truck
+20,7,2026-01-05,Oil Change,2775,Light Truck
+21,14,2026-05-17,Oil Change,1554,Pickup
+22,8,2026-10-24,Tyre Replacement,17849,Heavy Truck
+23,1,2026-12-07,Brake Service,7643,Mini Van
+24,20,2026-12-10,Oil Change,2204,Heavy Truck
+25,4,2026-01-25,Oil Change,1838,Heavy Truck
+26,17,2026-03-18,Brake Service,6629,Mini Van
+27,1,2026-09-07,Brake Service,8607,Mini Van
+28,9,2026-11-03,Oil Change,3896,Mini Van
+29,16,2026-05-04,Brake Service,3023,Heavy Truck
+30,3,2026-02-03,Brake Service,7812,Light Truck
+31,10,2026-12-15,Tyre Replacement,16463,Pickup
+32,8,2026-11-18,Engine Repair,32059,Heavy Truck
+33,6,2026-11-17,Brake Service,4764,Pickup
+34,17,2026-10-09,Oil Change,3668,Mini Van
+35,11,2026-01-16,Tyre Replacement,12486,Light Truck
+36,14,2026-06-24,Tyre Replacement,12439,Pickup
+37,5,2026-01-23,Tyre Replacement,16449,Mini Van
+38,4,2026-03-04,Brake Service,4405,Heavy Truck
+39,5,2026-07-09,Tyre Replacement,14449,Mini Van
+40,5,2026-11-25,Oil Change,2458,Mini Van
+41,4,2026-11-25,Brake Service,3294,Heavy Truck
+42,8,2026-07-12,Oil Change,3002,Heavy Truck
+43,16,2026-06-21,Tyre Replacement,12420,Heavy Truck
+44,9,2026-10-17,Brake Service,4826,Mini Van
+45,5,2026-05-28,Brake Service,4617,Mini Van
+46,7,2026-01-05,Engine Repair,22535,Light Truck
+47,11,2026-02-24,Oil Change,2898,Light Truck
+48,15,2026-09-17,Tyre Replacement,12415,Light Truck
+49,1,2026-02-27,Oil Change,2849,Mini Van
+50,8,2026-12-12,Tyre Replacement,10518,Heavy Truck
+51,16,2026-09-14,Tyre Replacement,17752,Heavy Truck
+52,13,2026-07-07,Tyre Replacement,12693,Mini Van
+53,8,2026-07-31,Oil Change,3015,Heavy Truck
+54,4,2026-07-03,Brake Service,5713,Heavy Truck
+55,9,2026-10-29,Tyre Replacement,7898,Mini Van
+56,8,2026-02-01,Oil Change,3728,Heavy Truck
+57,6,2026-05-22,Oil Change,3262,Pickup
+58,6,2026-07-28,Tyre Replacement,12251,Pickup
+59,13,2026-09-09,Brake Service,8745,Mini Van
+60,11,2026-09-28,Brake Service,8086,Light Truck
+61,8,2026-07-26,Oil Change,2612,Heavy Truck
+62,1,2026-01-13,Oil Change,3406,Mini Van
+63,18,2026-11-05,Brake Service,8449,Pickup
+64,10,2026-08-06,Oil Change,1816,Pickup
+65,6,2026-05-10,Oil Change,2328,Pickup
+66,11,2026-08-24,Tyre Replacement,7950,Light Truck
+67,17,2026-03-02,Oil Change,3959,Mini Van
+68,16,2026-02-24,Oil Change,1916,Heavy Truck
+69,9,2026-03-28,Tyre Replacement,10274,Mini Van
+70,8,2026-06-13,Brake Service,5003,Heavy Truck
+71,2,2026-03-23,Oil Change,1561,Pickup
+72,1,2026-03-06,Engine Repair,34393,Mini Van
+73,13,2026-07-15,Tyre Replacement,15596,Mini Van
+74,6,2026-06-05,Tyre Replacement,9838,Pickup
+75,10,2026-09-17,Brake Service,8494,Pickup
+76,6,2026-04-10,Brake Service,3563,Pickup
+77,12,2026-02-07,Oil Change,2696,Heavy Truck
+78,5,2026-03-29,Oil Change,3751,Mini Van
+79,13,2026-05-04,Oil Change,1925,Mini Van
+80,2,2026-06-21,Oil Change,2048,Pickup
+81,12,2026-05-01,Oil Change,2802,Heavy Truck
+82,4,2026-07-21,Oil Change,3118,Heavy Truck
+83,16,2026-01-05,Engine Repair,34624,Heavy Truck
+84,15,2026-08-28,Brake Service,6510,Light Truck
+85,1,2026-06-27,Brake Service,3766,Mini Van
+86,19,2026-11-08,Oil Change,2683,Light Truck
+87,3,2026-11-14,Brake Service,6843,Light Truck
+88,10,2026-08-14,Engine Repair,32976,Pickup
+89,3,2026-10-13,Brake Service,8398,Light Truck
+90,15,2026-01-19,Tyre Replacement,15271,Light Truck
+91,3,2026-11-22,Oil Change,3499,Light Truck
+92,17,2026-10-17,Tyre Replacement,6825,Mini Van
+93,11,2026-03-30,Oil Change,2354,Light Truck
+94,6,2026-08-11,Brake Service,8256,Pickup
+95,8,2026-05-16,Brake Service,5474,Heavy Truck
+96,20,2026-04-22,Brake Service,7112,Heavy Truck
+97,18,2026-08-27,Oil Change,2715,Pickup
+98,9,2026-10-24,Oil Change,3047,Mini Van
+99,20,2026-05-02,Brake Service,5359,Heavy Truck
+100,19,2026-11-10,Brake Service,6497,Light Truck
+101,6,2026-01-07,Oil Change,3406,Pickup
+102,13,2026-02-16,Brake Service,6002,Mini Van
+103,10,2026-02-20,Oil Change,1614,Pickup
+104,5,2026-10-04,Tyre Replacement,11832,Mini Van
+105,16,2026-06-25,Oil Change,2571,Heavy Truck
+106,18,2026-11-20,Tyre Replacement,7797,Pickup
+107,15,2026-11-21,Tyre Replacement,10126,Light Truck
+108,3,2026-09-12,Oil Change,2917,Light Truck
+109,20,2026-11-09,Oil Change,3789,Heavy Truck
+110,15,2026-11-30,Oil Change,3676,Light Truck
+111,18,2026-06-22,Tyre Replacement,7945,Pickup
+112,6,2026-12-15,Tyre Replacement,16781,Pickup
+113,4,2026-05-11,Oil Change,1589,Heavy Truck
+114,19,2026-08-24,Oil Change,1589,Light Truck
+115,19,2026-08-30,Oil Change,2339,Light Truck
+116,15,2026-01-04,Oil Change,2048,Light Truck
+117,6,2026-08-28,Tyre Replacement,10660,Pickup
+118,4,2026-08-20,Tyre Replacement,12744,Heavy Truck
+119,3,2026-03-20,Oil Change,2060,Light Truck
+120,19,2026-06-15,Brake Service,4934,Light Truck
+121,8,2026-08-09,Brake Service,3867,Heavy Truck
+122,20,2026-04-13,Engine Repair,31592,Heavy Truck
+123,7,2026-02-19,Tyre Replacement,11305,Light Truck
+124,11,2026-02-02,Oil Change,3114,Light Truck
+125,11,2026-10-19,Oil Change,3978,Light Truck
+126,20,2026-11-08,Oil Change,3081,Heavy Truck
+127,2,2026-07-13,Brake Service,6434,Pickup
+128,19,2026-10-07,Tyre Replacement,9246,Light Truck
+129,13,2026-06-20,Tyre Replacement,14476,Mini Van
+130,6,2026-10-24,Brake Service,6706,Pickup
+131,10,2026-05-28,Oil Change,2059,Pickup
+132,8,2026-05-12,Tyre Replacement,12337,Heavy Truck
+133,2,2026-10-13,Oil Change,1965,Pickup
+134,19,2026-05-23,Tyre Replacement,14536,Light Truck
+135,1,2026-03-08,Engine Repair,19718,Mini Van
+136,4,2026-02-12,Oil Change,2605,Heavy Truck
+137,13,2026-07-15,Oil Change,3660,Mini Van
+138,10,2026-03-09,Oil Change,2477,Pickup
+139,8,2026-07-07,Oil Change,2194,Heavy Truck
+140,6,2026-11-05,Oil Change,1664,Pickup
+141,5,2026-03-28,Brake Service,5205,Mini Van
+142,14,2026-04-29,Brake Service,5999,Pickup
+143,19,2026-08-03,Oil Change,2567,Light Truck
+144,2,2026-05-21,Brake Service,7569,Pickup
+145,7,2026-04-04,Tyre Replacement,13639,Light Truck
+146,15,2026-07-08,Tyre Replacement,7741,Light Truck
+147,20,2026-04-27,Brake Service,4431,Heavy Truck
+148,18,2026-04-28,Brake Service,4654,Pickup
+149,16,2026-05-19,Oil Change,2317,Heavy Truck
+150,17,2026-10-05,Oil Change,2290,Mini Van
